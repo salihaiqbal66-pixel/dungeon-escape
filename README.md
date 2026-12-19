@@ -182,5 +182,5 @@ When a game ends (win, death, or `q`), you enter a one-word name (cut to 12 char
 
 ## Author
 
-[Your name] · [Roll no.] · [Section]
+Saliha Iqbal · SP25-BED-084 
 DSA Lab Final Project
